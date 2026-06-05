@@ -1,0 +1,60 @@
+body {
+    font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+    background: #fafafa;
+    color: #333;
+}
+
+h2,
+h3 {
+    color: #34495e;
+}
+
+a {
+    color: #34495e;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #2c3e50;
+    text-decoration: underline;
+}
+
+table {
+    background: #fff;
+}
+
+th {
+    background: #f2f4f7;
+    color: #2f2f2f;
+}
+
+input,
+textarea,
+select,
+button {
+    font-family: inherit;
+}
+
+button {
+    color: #2f2f2f;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #dcdcdc;
+}
+
+.stato-aperto {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+.stato-lavorazione {
+    color: #b8860b;
+    font-weight: bold;
+}
+
+.stato-risolto {
+    color: #a93226;
+    font-weight: bold;
+}
